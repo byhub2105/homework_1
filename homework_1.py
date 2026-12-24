@@ -1,10 +1,3 @@
-price = float(input('Введіть ціну товару '))
-quantity = int(input('Введіть кількість товару '))
-full_price = price*quantity
-DELIVERY = 150
-final_check = full_price+DELIVERY
-print(f'Фінальна ціна {final_check:.2f}')
-
 # 3.1
 # FUEL_PRICE = 72.5
 # CONSUMPTION_PER_100KM = 10
